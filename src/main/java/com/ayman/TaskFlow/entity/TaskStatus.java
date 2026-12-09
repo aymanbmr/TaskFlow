@@ -1,4 +1,4 @@
-package com.ayman.TaskFlow.Entity;
+package com.ayman.TaskFlow.entity;
 
 public enum TaskStatus {
         TODO,

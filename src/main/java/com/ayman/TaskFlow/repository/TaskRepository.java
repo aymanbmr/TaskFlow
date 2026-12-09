@@ -1,6 +1,6 @@
-package com.ayman.TaskFlow.Repository;
+package com.ayman.TaskFlow.repository;
 
-import com.ayman.TaskFlow.Entity.Task;
+import com.ayman.TaskFlow.entity.Task;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
